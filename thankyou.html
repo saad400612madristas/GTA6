@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You - GTA 6 Pre Order</title>
+  <style>
+    /* Body & Background */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #0a0012, #1a0028, #2a0140);
+      color: #ffd700;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Container */
+    .thankyou-container {
+      max-width: 800px;
+      margin: 100px auto 50px auto;
+      padding: 40px 30px;
+      background: rgba(0, 0, 0, 0.85);
+      border-radius: 20px;
+      border: 2px solid #9b5de5;
+      box-shadow: 0 0 30px rgba(155, 93, 229, 0.7);
+      text-align: center;
+      color: #ffd700;
+    }
+
+    /* Logo */
+    .thankyou-container img {
+      width: 180px;
+      margin-bottom: 20px;
+      animation: glow 1.5s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { filter: drop-shadow(0 0 10px #ffd700); }
+      to   { filter: drop-shadow(0 0 30px #ff00c8); }
+    }
+
+    /* Headings */
+    .thankyou-container h1 {
+      font-size: 3rem;
+      color: #ff00c8;
+      margin-bottom: 15px;
+      text-shadow: 0 0 15px #ff00c8, 0 0 25px #9b5de5;
+    }
+
+    .thankyou-container h2 {
+      font-size: 2rem;
+      color: #00f5ff;
+      text-shadow: 0 0 10px #00f5ff, 0 0 20px #9b5de5;
+    }
+
+    /* Paragraph */
+    .thankyou-container p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    /* Back to Home link */
+    .thankyou-container a {
+      display: inline-block;
+      padding: 12px 25px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: #00f5ff;
+      background: rgba(155, 93, 229, 0.4);
+      border-radius: 25px;
+      text-decoration: none;
+      box-shadow: 0 0 15px #00f5ff, 0 0 25px #9b5de5;
+      transition: all 0.3s ease;
+    }
+
+    .thankyou-container a:hover {
+      background: rgba(255,0,200,0.4);
+      color: #ffd700;
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #ff00c8, 0 0 50px #9b5de5;
+    }
+
+    /* Details styling */
+    .thankyou-container details {
+      background: rgba(0,0,0,0.7);
+      border: 2px solid #9b5de5;
+      border-radius: 15px;
+      padding: 15px 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      color: #ffd700;
+      box-shadow: 0 0 20px rgba(155, 93, 229, 0.5);
+    }
+
+    .thankyou-container details summary {
+      font-size: 1.3rem;
+      font-weight: bold;
+      cursor: pointer;
+      outline: none;
+      list-style: none;
+      position: relative;
+      padding-left: 25px;
+      color: #ff00c8;
+      text-shadow: 0 0 5px #ff00c8;
+    }
+
+    .thankyou-container details summary::before {
+      content: "▶";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 1rem;
+      transition: transform 0.3s ease;
+      color: #ff00c8;
+    }
+
+    .thankyou-container details[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    .thankyou-container details p {
+      margin-top: 10px;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #ffdd55;
+    }
+
+    .thankyou-container details summary:hover {
+      color: #00f5ff;
+      text-shadow: 0 0 10px #00f5ff, 0 0 20px #9b5de5;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px 0;
+      background: rgba(10,0,18,0.9);
+      color: #ffd700;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 0.9rem;
+      box-shadow: 0 -5px 15px rgba(155,93,229,0.5);
+      width: 100%;
+    }
+
+    @media (max-width: 600px) {
+      .thankyou-container {
+        padding: 25px 15px;
+        margin: 80px 10px 40px 10px;
+      }
+      .thankyou-container h1 {
+        font-size: 2.2rem;
+      }
+      .thankyou-container h2 {
+        font-size: 1.5rem;
+      }
+      .thankyou-container p, .thankyou-container details p {
+        font-size: 0.95rem;
+      }
+    }
+    .bg-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('gta6thumbnail.jpg') no-repeat center center;
+  background-size: cover;
+  opacity: 0.15; /* very subtle */
+  z-index: -1;
+}
+
+  </style>
+</head>
+<body>
+    <div class="bg-image"></div>
+  <div class="thankyou-container">
+    <img src="rockstar-games-logo-png_seeklogo-119326-removebg-preview.png" alt="Rockstar Logo">
+    <h1>Thank You!</h1>
+    <p>Thank you for pre-ordering GTA 6! Your order has been successfully received.<br>
+       We can’t wait for you to experience the ultimate adventure with Jason Duval and the gang.<br>
+       Stay tuned for updates and official release on May 26, 2026!</p>
+    <h2>The Game is Yours!!!</h2><br><br>
+    <a href="index.html">Back to Home</a><br><br>
+
+    <details>
+      <summary>About This Website</summary>
+      <p>
+        1. This Web Page is Made by Shaikh Mohammad Saad.<br>
+        2. The Developer of this Web is a learner i.e: me 'Saad'.<br>
+        And hence I have taken help of AI for developing this Web.<br>
+        3. The Animations and the styles are 30% created using AI.<br>
+        4. All the other Elements are created by me 'Saad'.<br>
+        5. Thanks for using and visiting my Web!
+      </p>
+    </details>
+  </div>
+
+  <footer>
+    <p>© 2025 Shaikh Saad | All Rights Reserved | Rockstar Games Fan Project</p>
+  </footer>
+</body>
+</html>

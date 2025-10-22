@@ -1,0 +1,633 @@
+/* Body with dark GTA 6 gradient */
+body {
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: goldenrod;
+    margin: 0;
+    padding: 0;
+    font-weight: bolder;
+    text-shadow: 0px 0px 20px rgb(146, 109, 16);
+}
+
+/* ===== Hero 1 Section ===== */
+/* ===== Hero 1 Section ===== */
+.hero1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh;
+  padding: 50px 20px;
+  position: relative;
+  background: linear-gradient(135deg, #0a0012, #1a0028, #2a0140); /* Dark GTA 6 vibe */
+  overflow: hidden;
+  color: #ffd700;
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Background image behind the fieldset */
+.hero1::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('your-background-image.png') no-repeat center center/cover;
+  opacity: 0.15;  /* adjust transparency */
+  z-index: 1;
+  pointer-events: none;
+  background: url('gta6thumbnail.jpg') no-repeat center center/cover;
+
+}
+
+/* Fieldset styling */
+.hero1 fieldset {
+  position: relative;
+  z-index: 2;  /* above background image */
+  border: 2px solid #9b5de5;
+  border-radius: 20px;
+  padding: 40px 30px;
+  background: rgba(0, 0, 0, 0.7); /* semi-transparent dark */
+  box-shadow: 0 0 30px rgba(155, 93, 229, 0.6);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Paragraph above heading */
+.hero1 p {
+  font-size: 1.2rem;
+  color: #ffdd55;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* H2 styling (main title) */
+.hero1 h2 {
+  font-size: 3rem;
+  color: #ff00c8;
+  text-shadow: 0 0 15px #ff00c8, 0 0 25px #9b5de5;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Hero logo/image */
+.hero1 img {
+  width: 50%;
+  max-width: 300px;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 0 30px #00f5ff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hero1 img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px #ff00c8;
+}
+
+/* H1 styling (COMING SOON) with animated gradient */
+.hero1 h1 {
+  font-size: 2.8rem;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(270deg, #ff00c8, #9b5de5, #00f5ff, #ff00c8);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(255, 0, 200, 0.5);
+  animation: gradientMove 8s ease infinite;
+  margin-top: 20px;
+  line-height: 1.3;
+}
+
+/* Gradient animation for H1 */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  .hero1 h2 {
+    font-size: 2.2rem;
+  }
+  .hero1 h1 {
+    font-size: 2rem;
+  }
+  .hero1 img {
+    width: 70%;
+  }
+  .hero1 fieldset {
+    padding: 30px 20px;
+  }
+}
+
+
+.hero2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: rgb(68, 13, 82);  /* lets the body gradient show through */
+    padding: 50px 20px;
+    min-height: 80vh;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+/* Navbar container */
+nav {
+  position: fixed;         /* stays at the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(10, 0, 18, 0.85); /* dark translucent */
+  display: flex;
+  justify-content: center;
+  gap: 20px;              /* spacing between links */
+  padding: 10px 0;        /* reduced from 15px */
+  z-index: 1000;           /* stays above content */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Navbar links */
+nav a {
+  color: #00f5ff;
+  font-size: 20px;         /* slightly smaller */
+  text-decoration: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  padding: 6px 15px;       /* reduced padding */
+  border-radius: 20px;     /* softer rounded edges */
+  background: rgba(0,0,0,0.2);
+  box-shadow: 0 0 8px #00f5ff;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+nav a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00f5ff, 0 0 25px #9b5de5;
+  background: rgba(155, 93, 229, 0.4);
+}
+
+.trailer-video {
+    width: 100%;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px #ff00c8;
+}
+.hero2 h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    font-size: 50px;
+    text-shadow: 0px 0px 25px rgb(119, 89, 14);
+} 
+/* ===== Hero 3 (About GTA VI) ===== */
+.hero3 {
+  background: radial-gradient(circle at top, #12001b 0%, #000000 100%);
+  color: goldenrod;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 80px 40px;
+  gap: 40px;
+  border-top: 2px solid #9b5de5;
+  border-bottom: 2px solid #9b5de5;
+}
+
+/* Text section */
+.hero3-content {
+  flex: 1;
+  max-width: 600px;
+  text-align: left;
+}
+
+.hero3 h1 {
+  font-size: 3.5rem;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(90deg, #ff00c8, #00f5ff, #9b5de5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(255, 0, 200, 0.5), 0 0 25px rgba(0, 245, 255, 0.4);
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  animation: glowPulse 3s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 10px #ff00c8; }
+  50% { text-shadow: 0 0 25px #00f5ff; }
+  100% { text-shadow: 0 0 10px #9b5de5; }
+}
+
+
+/* Paragraph */
+.hero3 h2 {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #e0b14a;
+  font-family: 'Poppins', sans-serif;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(155, 93, 229, 0.3);
+}
+
+/* Image styling */
+.hero3-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 0, 200, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.hero3-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 60px rgba(0, 245, 255, 0.5);
+}
+
+/* Features list */
+.hero3 ul {
+  list-style: none;
+  margin-top: 25px;
+  padding: 0;
+}
+.hero3 li {
+  font-size: 1rem;
+  color: #ffc76e;
+  font-family: 'Poppins', sans-serif;
+  margin: 10px 0;
+  padding-left: 25px;
+  position: relative;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+.hero3 li::before {
+  content: "★";
+  position: absolute;
+  left: 0;
+  color: #9b5de5;
+  text-shadow: 0 0 10px #ff00c8;
+}
+.hero3 li:hover {
+  transform: translateX(5px);
+  color: #00f5ff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero3 {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero3-content {
+    text-align: center;
+  }
+  .hero3 h1 {
+    font-size: 2.3rem;
+  }
+}
+
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+fieldset {
+    border: 2px solid #9b5de5;         /* purple border for GTA vibe */
+    border-radius: 15px;               /* rounded corners */
+    padding: 30px 150px;                /* inner spacing */
+    background: rgba(0, 0, 0, 0.6);   /* semi-transparent dark background */
+    box-shadow: 0 0 20px #ff00c8, 0 0 40px #9b5de5; /* neon glow */
+    max-width: 500px;                  /* keeps it compact */
+    margin: 20px auto;                 /* center horizontally */
+    color: goldenrod;                  /* text color */
+    font-family: 'Orbitron', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Optional: add glow on hover */
+fieldset:hover {
+    box-shadow: 0 0 30px #ff00c8, 0 0 50px #9b5de5;
+}
+
+.hero3 h1{
+    font-size: 50px;
+    font-family: fantasy;
+    text-shadow: 0px 0px 20px rgb(148, 108, 8);
+}
+.hero4 {
+  background: linear-gradient(180deg, #000000, #1a0026);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero4 fieldset {
+  margin: 0 auto;
+  max-width: 500px;
+  border: 2px solid #ff00c8;
+  border-radius: 15px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 0 15px #ff00c8;
+}
+
+.hero4 input {
+  width: 80%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #888;
+  border-radius: 8px;
+  background: #111;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+}
+
+.hero4 .button {
+  background: #ff00c8;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+}
+
+.hero4 .button:hover {
+  background: #9b5de5;
+  transform: scale(1.05);
+}
+.hero4 a{
+  text-decoration: none;
+  font-weight: bolder;
+}
+
+hr {
+    border: none;
+    height: 4px;
+    width: 80%;
+    background: linear-gradient(90deg, #ff00c8, #9b5de5, #00f5ff);
+    box-shadow: 0 0 15px #ff00c8, 0 0 30px #9b5de5;
+    margin: 30px auto;
+    border-radius: 5px;
+}
+
+/* --- Preloader --- */
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  animation: fadeOut 1s ease 7s forwards; /* fade after 7s */
+}
+
+#preloader .logo {
+  width: 180px;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+/* Rockstar-style glow animation */
+@keyframes glow {
+  from { filter: drop-shadow(0 0 10px #ffd700); }
+  to   { filter: drop-shadow(0 0 30px #ff00c8); }
+}
+
+/* Smooth fade-out */
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+.preloader h3{
+    font-family: cursive;
+    font-weight: bold;
+    color: #9b5de5;
+    text-shadow: 0px 0px 20px #472175;
+}
+.preloader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.preloader-text {
+  color: goldenrod;
+  font-size: 20px;
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 15px;
+  letter-spacing: 1px;
+  animation: fadeInText 2s ease-in-out 2s forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInText {
+  to { opacity: 1; }
+}
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  flex-direction: column;  /* stack logo and text vertically */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#preloader .logo {
+  width: 180px;
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+.preloader-text {
+  color: goldenrod;
+  font-family: 'Orbitron', sans-serif;
+  font-size: 20px;
+  margin-top: 20px;       /* space between logo and text */
+  text-align: center;
+  letter-spacing: 1px;
+  animation: fadeInText 2s ease-in-out 1s forwards;
+  opacity: 0;
+}
+
+/* Glow animation for logo */
+@keyframes glow {
+  from { filter: drop-shadow(0 0 10px #ffd700); }
+  to   { filter: drop-shadow(0 0 30px #ff00c8); }
+}
+
+/* Fade-in for the text below logo */
+@keyframes fadeInText {
+  to { opacity: 1; }
+}
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 80%;                 /* responsive width */
+    max-width: 400px;           /* cap maximum size */
+    padding: 12px 20px;         /* inner spacing */
+    margin: 10px 0;             /* spacing between fields */
+    border: 2px solid #9b5de5; /* border color matches theme */
+    border-radius: 10px;        /* rounded corners */
+    background: rgba(0, 0, 0, 0.5); /* transparent dark background */
+    color: goldenrod;           /* text color */
+    font-size: 18px;            /* readable font size */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: all 0.3s ease;  /* smooth hover/focus transition */
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+    outline: none;              /* remove default blue outline */
+    border-color: #ff00c8;      /* glow effect on focus */
+    box-shadow: 0 0 10px #ff00c8, 0 0 20px #9b5de5;
+    background: rgba(0, 0, 0, 0.7);
+}
+input[type="checkbox"] {
+  display: none;
+}
+
+/* Custom checkbox container */
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: goldenrod;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  justify-content: center;
+}
+.checkbox-container .checkmark {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #9b5de5;
+  border-radius: 5px;
+  position: relative;
+  background: rgba(0,0,0,0.5);
+  transition: all 0.3s ease;
+  box-shadow: 0 0 5px #9b5de5;
+}
+
+/* Show checkmark when checked */
+.checkbox-container input:checked + .checkmark::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 6px;
+  height: 12px;
+  border: solid #ff00c8;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Hover effect */
+.checkbox-container:hover .checkmark {
+  box-shadow: 0 0 15px #ff00c8, 0 0 30px #9b5de5;
+}
+ button {
+    background: linear-gradient(90deg, #ff00c8, #9b5de5, #00f5ff);
+    background-size: 300% 300%;
+    color: black;
+    font-weight: bold;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff00c8, 0 0 30px #9b5de5;
+    transition: all 0.3s ease;
+    animation: gradientMove 5s ease infinite;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #ff00c8, 0 0 50px #9b5de5;
+}
+/* ===== FOOTER ===== */
+.footer {
+  background: radial-gradient(circle at top, #0b0013, #000);
+  color: #e0b14a;
+  text-align: center;
+  padding: 60px 20px 20px;
+  border-top: 2px solid #9b5de5;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+}
+
+.footer-logo {
+  height: 70px;
+  width: auto;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 10px #9b5de5);
+}
+
+.footer-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+  color: #ff00c8;
+  text-shadow: 0 0 10px #ff00c8;
+}
+
+.footer-content p {
+  font-size: 0.95rem;
+  color: #d1d1d1;
+  margin-bottom: 25px;
+}
+
+/* Footer navigation links */
+.footer-links a {
+  color: #ffc76e;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+.footer-links a:hover {
+  color: #00f5ff;
+  text-shadow: 0 0 10px #00f5ff;
+}
+
+/* Social icons */
+.social-icons {
+  margin-top: 20px;
+}
+.social-icons a {
+  color: #9b5de5;
+  margin: 0 10px;
+  font-size: 1.5rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.social-icons a:hover {
+  color: #ff00c8;
+  transform: scale(1.2);
+}
+
+/* Copyright */
+.footer .copyright {
+  margin-top: 40px;
+  font-size: 0.8rem;
+  color: #aaa;
+  border-top: 1px solid #9b5de5;
+  padding-top: 15px;
+}

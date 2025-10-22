@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rockstar Games - GTA 6 Pre Order</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <img src="rockstar-games-logo-png_seeklogo-119326-removebg-preview.png" alt="rockstar" class="logo"><br><br>
+    <p class="preloader-text">A Fanmade Website made by - Shaikh Saad</p>
+  </div>
+
+  <!-- Main content -->
+  <div id="maincontent" style="display: none;">
+    <nav>
+      <a href="#hero1">Home</a>
+      <a href="#hero2">Trailer</a>
+      <a href="#hero3">About GTA VI</a>
+      <a href="#hero4">Pre-Order Now</a>
+    </nav>
+
+    <section id="hero1" class="hero1">
+  <fieldset>
+    <p>Rockstar Games Present!</p>
+    <h2>Grand Theft Auto VI</h2>
+    <img src="gta6transparent-removebg-preview.png" height="50%" width="50%" alt="GTA 6 Logo"><br>
+    <h1>COMING SOON ON<br>MAY 26 2026!</h1>
+  </fieldset>
+</section>
+
+
+    <section id="hero2" class="hero2">
+      <h1>GTA 6 Official Trailer</h1>
+      <video controls poster="gta6thumbnail.jpg" class="trailer-video">
+        <source src="GTA6.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+   <section id="hero3" class="hero3">
+  <div class="hero3-content">
+    <h1>About Grand Theft Auto VI</h1>
+
+    <h2>
+      Step into the neon-soaked streets of <b>Vice City</b> once again — reimagined for a
+      new generation. GTA VI follows the lives of <b>Lucia</b> and <b>Jason</b>,
+      two ambitious outlaws chasing freedom, love, and danger in a city that never sleeps.
+      Experience a world that evolves with every heist, betrayal, and dream.
+    </h2>
+
+    <ul>
+      <li>🌆 Massive open-world Vice City map with real-time weather & traffic AI</li>
+      <li>💥 Dual-protagonist story with dynamic switching between Lucia & Jason</li>
+      <li>🚗 Next-gen driving physics and customizable vehicles</li>
+      <li>💸 Online mode with evolving economy and territories</li>
+      <li>🎧 Realistic radio stations, clubs & immersive nightlife</li>
+    </ul>
+  </div>
+
+  <div class="hero3-image">
+    <img src="Jason-gta6.webp" alt="GTA VI Main Characters">
+  </div>
+</section>
+
+
+
+    <section id="hero4" class="hero4">
+  <h1>Order Now!</h1>
+  <h3>
+    Get your hands on the Treasure Now! <b>30% OFF</b> till December 2025!<br>
+    Get the Game before the time runs out!
+  </h3>
+  <hr>
+
+  <form action="thankyou.html" method="post">
+    <fieldset>
+      <h2>Enter your Details to Register!</h2>
+
+      <label>Full Name:</label><br>
+      <input type="text" placeholder="Enter Name" required><br><br>
+
+      <label>Rockstar Account ID:</label><br>
+      <input type="text" placeholder="Enter your ID" required><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" placeholder="Enter E-mail" required><br><br>
+
+      <label>Password:</label><br>
+      <input type="password" placeholder="Enter Password" required><br><br>
+
+      <div style="text-align: center;">
+        <label class="checkbox-container">
+          <input type="checkbox" required>
+          <span class="checkmark"></span>
+          I agree to the Terms & Conditions
+        </label>
+      </div><br><br>
+
+      <a href="thankyou.html" class="button">Submit</a>
+    </fieldset>
+  </form>
+</section>
+
+  <script>
+    window.addEventListener("load", () => {
+      const preloader = document.getElementById("preloader");
+      const mainContent = document.getElementById("maincontent");
+
+      // Wait 6 seconds, then fade out
+      setTimeout(() => {
+        preloader.classList.add("fade-out");
+        setTimeout(() => {
+          preloader.style.display = "none";
+          mainContent.style.display = "block";
+        }, 1000); // matches fade animation
+      }, 6000); // show for 6 sec
+    });
+  </script>
+  <footer class="footer">
+  <div class="footer-content">
+    <img src="rockstar-games-logo-png_seeklogo-119326-removebg-preview.png" alt="Rockstar Logo" class="footer-logo">
+    <h2>Rockstar Games Fanmade Site</h2>
+    <p>Created by Shaikh Saad | A tribute to GTA VI</p>
+
+    <div class="footer-links">
+      <a href="#hero1">Home</a>
+      <a href="#hero2">Trailer</a>
+      <a href="#hero3">About</a>
+      <a href="#hero4">Pre-Order</a>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+    </div>
+  </div>
+
+  <p class="copyright">
+    © 2025 Shaikh Saad | All Rights Reserved | Rockstar Games Fan Project
+  </p>
+</footer>
+
+</body>
+</html>
